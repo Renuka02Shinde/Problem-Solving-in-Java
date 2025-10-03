@@ -1,0 +1,64 @@
+📌 Important Placement-Level Coding Questions
+🔹 Array Questions
+
+Find the largest and smallest element in an array.
+
+Reverse an array in place.
+
+Check if an array is sorted.
+
+Find the second largest element in an array.
+
+Rotate an array by k positions (left/right).
+
+Find missing number in an array of 1 to N.
+
+Find duplicate elements in an array.
+
+Find the majority element (appears more than N/2 times).
+
+Implement Kadane’s Algorithm (Maximum Subarray Sum).
+
+Merge two sorted arrays without extra space.
+
+Sort an array of 0s, 1s, and 2s (Dutch National Flag problem).
+
+Find the pair of elements whose sum is closest to a given number.
+
+Find intersection & union of two arrays.
+
+Find the equilibrium index (sum of left = sum of right).
+
+Find subarray with a given sum.
+
+🔹 String Questions
+
+Reverse a string without using built-in functions.
+
+Check if a string is a palindrome.
+
+Count vowels and consonants in a string.
+
+Find the first non-repeating character in a string.
+
+Remove duplicate characters from a string.
+
+Find the longest substring without repeating characters.
+
+Check if two strings are anagrams of each other.
+
+Implement string compression (aaabb → a3b2).
+
+Check if one string is a rotation of another (ABCD → CDAB).
+
+Count occurrences of each word in a string.
+
+Find the longest common prefix among an array of strings.
+
+Implement a basic string matching (without using built-in).
+
+Convert a string to integer (implement atoi).
+
+Generate all permutations of a string.
+
+Find the smallest window in a string containing all characters of another string.
